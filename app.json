@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "NEWS AERO",
+    "slug": "news-aero",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0057B8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.newsaero.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0057B8"
+      },
+      "package": "com.newsaero.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "NEWS AERO",
+      "shortName": "NEWS AERO",
+      "description": "Actualités aéronautique en Afrique",
+      "lang": "fr",
+      "scope": "/",
+      "themeColor": "#0057B8",
+      "backgroundColor": "#FFFFFF",
+      "display": "standalone",
+      "startUrl": "/",
+      "orientation": "portrait",
+      "dir": "ltr",
+      "preferRelatedApplications": false,
+      "build": {
+        "babel": {
+          "include": [
+            "@react-navigation",
+            "react-native-gesture-handler",
+            "react-native-screens",
+            "react-native-safe-area-context"
+          ]
+        }
+      },
+      "bundler": "metro",
+      "output": "static"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "news-aero"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "web": {
+            "output": "static"
+          }
+        }
+      ]
+    ]
+  }
+}
+

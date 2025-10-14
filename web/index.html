@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no"
+    />
+    
+    <!-- SEO -->
+    <title>NEWS AERO - Actualités Aéronautique Afrique</title>
+    <meta name="description" content="Votre source d'information sur l'aéronautique en Afrique. Suivez les dernières actualités des compagnies aériennes, aéroports et aviation africaine." />
+    <meta name="keywords" content="aéronautique, aviation, afrique, actualités, compagnies aériennes, aéroports" />
+    <meta name="author" content="NEWS AERO" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://newsaero.com/" />
+    <meta property="og:title" content="NEWS AERO - Actualités Aéronautique Afrique" />
+    <meta property="og:description" content="Votre source d'information sur l'aéronautique en Afrique" />
+    <meta property="og:image" content="https://newsaero.com/og-image.jpg" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://newsaero.com/" />
+    <meta property="twitter:title" content="NEWS AERO - Actualités Aéronautique Afrique" />
+    <meta property="twitter:description" content="Votre source d'information sur l'aéronautique en Afrique" />
+    <meta property="twitter:image" content="https://newsaero.com/twitter-image.jpg" />
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0057B8" />
+    <meta name="msapplication-TileColor" content="#0057B8" />
+    
+    <!-- Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Fonts (optional - uncomment when ready) -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" /> -->
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="/static/js/bundle.js" as="script" />
+    
+    <style>
+      /* Critical CSS - Loading state */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      html, body, #root {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+      
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+          'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+          sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        background-color: #FFFFFF;
+      }
+      
+      /* Loading spinner */
+      #loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #FFFFFF;
+        z-index: 9999;
+      }
+      
+      .loading-logo {
+        font-size: 64px;
+        margin-bottom: 20px;
+        animation: pulse 2s ease-in-out infinite;
+      }
+      
+      .loading-text {
+        font-size: 24px;
+        font-weight: 700;
+        color: #0057B8;
+        margin-bottom: 30px;
+      }
+      
+      .loading-spinner {
+        width: 50px;
+        height: 50px;
+        border: 4px solid #E5E5E5;
+        border-top-color: #0057B8;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+      }
+      
+      /* Hide scrollbar for mobile-like experience */
+      ::-webkit-scrollbar {
+        width: 0px;
+        background: transparent;
+      }
+      
+      /* Disable text selection on mobile-like elements */
+      .no-select {
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>
+      <div style="padding: 20px; text-align: center; font-family: sans-serif;">
+        <h1>⚠️ JavaScript Required</h1>
+        <p>NEWS AERO requires JavaScript to run. Please enable JavaScript in your browser.</p>
+        <p style="margin-top: 20px;">
+          <strong>NEWS AERO nécessite JavaScript pour fonctionner. Veuillez activer JavaScript dans votre navigateur.</strong>
+        </p>
+      </div>
+    </noscript>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <div class="loading-logo">✈️</div>
+      <div class="loading-text">NEWS AERO</div>
+      <div class="loading-spinner"></div>
+    </div>
+    
+    <!-- React Root -->
+    <div id="root"></div>
+    
+    <script>
+      // Remove loading screen once app loads
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          const loadingScreen = document.getElementById('loading-screen');
+          if (loadingScreen) {
+            loadingScreen.style.opacity = '0';
+            loadingScreen.style.transition = 'opacity 0.3s ease-out';
+            setTimeout(function() {
+              loadingScreen.style.display = 'none';
+            }, 300);
+          }
+        }, 500);
+      });
+      
+      // Service Worker for PWA (optional)
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/service-worker.js').then(
+            function(registration) {
+              console.log('ServiceWorker registered:', registration);
+            },
+            function(err) {
+              console.log('ServiceWorker registration failed:', err);
+            }
+          );
+        });
+      }
+    </script>
+  </body>
+</html>
+

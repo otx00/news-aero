@@ -1,0 +1,186 @@
+{
+  "common": {
+    "next": "Suivant",
+    "previous": "Précédent",
+    "skip": "Passer",
+    "start": "Commencer",
+    "continue": "Continuer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "retry": "Réessayer",
+    "share": "Partager",
+    "close": "Fermer"
+  },
+  "onboarding": {
+    "slide1_title": "Bienvenue sur NEWS AERO",
+    "slide1_subtitle": "Votre source d'information aéronautique en Afrique. Restez informé des dernières actualités du secteur.",
+    "slide2_title": "Actualités en temps réel",
+    "slide2_subtitle": "Suivez les dernières nouvelles sur les compagnies aériennes, aéroports et événements aéronautiques africains.",
+    "slide3_title": "Personnalisez votre expérience",
+    "slide3_subtitle": "Choisissez vos catégories et régions préférées pour recevoir du contenu adapté à vos intérêts.",
+    "slide4_title": "Magazines & Docuthèque",
+    "slide4_subtitle": "Accédez à nos e-magazines exclusifs et à une bibliothèque complète de documents aéronautiques."
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "Créer un compte",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "loginLater": "Se connecter plus tard",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "country": "Pays",
+    "phone": "Téléphone (optionnel)",
+    "alreadyHaveAccount": "Déjà un compte ?",
+    "noAccount": "Pas de compte ?",
+    "createAccount": "Créer un compte",
+    "continueAsGuest": "Continuer en tant que visiteur",
+    "errors": {
+      "invalidEmail": "Email invalide",
+      "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+      "passwordsDontMatch": "Les mots de passe ne correspondent pas",
+      "emailRequired": "L'email est requis",
+      "passwordRequired": "Le mot de passe est requis",
+      "firstNameRequired": "Le prénom est requis",
+      "lastNameRequired": "Le nom est requis",
+      "countryRequired": "Le pays est requis"
+    }
+  },
+  "preferences": {
+    "title": "Préférences",
+    "welcome": "Bienvenue {{name}}",
+    "welcomeGuest": "Bienvenue sur NEWS AERO",
+    "subtitle": "Personnalisez votre expérience en sélectionnant vos centres d'intérêt",
+    "categories": "Catégories",
+    "regions": "Zones géographiques",
+    "selectCategories": "Sélectionnez vos catégories préférées",
+    "selectRegions": "Sélectionnez vos régions préférées",
+    "savePreferences": "Enregistrer mes préférences",
+    "options": {
+      "airlines": "Airlines",
+      "airports": "Aéroports",
+      "bizjets": "Bizjets Actu",
+      "institutions": "Institutions",
+      "formations": "Formations",
+      "accords": "Accords aériens",
+      "allRegions": "Toutes les régions",
+      "quotes": "Ils ont dit",
+      "onThisDay": "Ce jour-là"
+    },
+    "regions": {
+      "central": "Afrique centrale",
+      "west": "Afrique de l'Ouest",
+      "east": "Afrique de l'Est",
+      "south": "Afrique du Sud",
+      "north": "Afrique du Nord",
+      "all": "Toute l'Afrique"
+    }
+  },
+  "home": {
+    "title": "Actualités",
+    "search": "Rechercher des articles...",
+    "categories": "Catégories",
+    "latestNews": "Dernières nouvelles",
+    "flashNews": "Flash Info",
+    "recentNews": "Actualités récentes",
+    "popularNews": "Actualités populaires",
+    "latestPublications": "Dernières publications",
+    "magazines": "E-Magazines",
+    "seeAll": "Voir tout",
+    "readMore": "Lire la suite",
+    "filters": {
+      "title": "Filtres",
+      "category": "Catégorie",
+      "region": "Région",
+      "country": "Pays",
+      "period": "Période",
+      "apply": "Appliquer",
+      "reset": "Réinitialiser"
+    }
+  },
+  "article": {
+    "publishedOn": "Publié le",
+    "by": "par",
+    "tags": "Tags",
+    "relatedArticles": "Articles liés",
+    "saveArticle": "Enregistrer l'article",
+    "saved": "Enregistré",
+    "share": "Partager",
+    "readTime": "{{minutes}} min de lecture"
+  },
+  "mySpace": {
+    "title": "Mon Espace",
+    "savedArticles": "Articles sauvegardés",
+    "history": "Historique",
+    "library": "Docuthèque",
+    "calendar": "Agenda",
+    "languages": "Langues",
+    "notifications": "Notifications",
+    "preferences": "Préférences",
+    "support": "Support",
+    "editorial": "Rédaction",
+    "newsletter": "Newsletter",
+    "jobs": "Espace Jobs",
+    "shareApp": "Partager l'application",
+    "rateApp": "Noter l'application",
+    "followUs": "Suivez-nous",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Confidentialité",
+    "contact": "Contact",
+    "about": "À propos de News Aero",
+    "logout": "Déconnexion",
+    "profile": "Profil",
+    "subscription": "Abonnement"
+  },
+  "tabs": {
+    "home": "Actualités",
+    "liveNews": "En ce moment",
+    "eMagazine": "E-magazine",
+    "search": "Recherche",
+    "mySpace": "Mon espace"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "notifications": "Notifications",
+    "notificationsEnabled": "Activées",
+    "notificationsDisabled": "Désactivées",
+    "darkMode": "Mode sombre",
+    "textSize": "Taille du texte",
+    "clearCache": "Vider le cache",
+    "version": "Version"
+  },
+  "search": {
+    "title": "Recherche",
+    "placeholder": "Rechercher des articles, auteurs...",
+    "results": "Résultats",
+    "noResults": "Aucun résultat trouvé",
+    "recent": "Recherches récentes",
+    "suggestions": "Suggestions"
+  },
+  "liveNews": {
+    "title": "En ce moment",
+    "breaking": "FLASH INFO",
+    "live": "En direct",
+    "update": "Mise à jour",
+    "refresh": "Actualiser"
+  },
+  "magazine": {
+    "title": "E-Magazines",
+    "latestIssue": "Dernier numéro",
+    "allIssues": "Tous les numéros",
+    "pages": "{{count}} pages",
+    "download": "Télécharger",
+    "read": "Lire",
+    "issueDate": "Numéro du {{date}}"
+  }
+}
+

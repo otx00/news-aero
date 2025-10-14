@@ -1,0 +1,31 @@
+# Code Owners for NEWS AERO
+# These owners will be automatically requested for review when PRs modify specific files
+
+# Default owner for everything
+* @your-github-username
+
+# Documentation
+*.md @your-github-username
+/docs/ @your-github-username
+
+# Configuration files
+*.json @your-github-username
+*.yml @your-github-username
+*.yaml @your-github-username
+
+# Source code
+/src/ @your-github-username
+
+# Tests
+/__tests__/ @your-github-username
+*.test.ts @your-github-username
+*.test.tsx @your-github-username
+
+# CI/CD
+/.github/ @your-github-username
+
+# Web specific
+/web/ @your-github-username
+vercel.json @your-github-username
+netlify.toml @your-github-username
+

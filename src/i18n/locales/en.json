@@ -1,0 +1,186 @@
+{
+  "common": {
+    "next": "Next",
+    "previous": "Previous",
+    "skip": "Skip",
+    "start": "Get Started",
+    "continue": "Continue",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "search": "Search",
+    "filter": "Filter",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "share": "Share",
+    "close": "Close"
+  },
+  "onboarding": {
+    "slide1_title": "Welcome to NEWS AERO",
+    "slide1_subtitle": "Your source for aviation news in Africa. Stay informed about the latest industry developments.",
+    "slide2_title": "Real-time News",
+    "slide2_subtitle": "Follow the latest news about African airlines, airports, and aviation events.",
+    "slide3_title": "Customize Your Experience",
+    "slide3_subtitle": "Choose your favorite categories and regions to receive content tailored to your interests.",
+    "slide4_title": "Magazines & Library",
+    "slide4_subtitle": "Access our exclusive e-magazines and a complete library of aviation documents."
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot password?",
+    "loginLater": "Login later",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "country": "Country",
+    "phone": "Phone (optional)",
+    "alreadyHaveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create account",
+    "continueAsGuest": "Continue as guest",
+    "errors": {
+      "invalidEmail": "Invalid email",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "passwordsDontMatch": "Passwords don't match",
+      "emailRequired": "Email is required",
+      "passwordRequired": "Password is required",
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "countryRequired": "Country is required"
+    }
+  },
+  "preferences": {
+    "title": "Preferences",
+    "welcome": "Welcome {{name}}",
+    "welcomeGuest": "Welcome to NEWS AERO",
+    "subtitle": "Customize your experience by selecting your interests",
+    "categories": "Categories",
+    "regions": "Geographic Regions",
+    "selectCategories": "Select your favorite categories",
+    "selectRegions": "Select your favorite regions",
+    "savePreferences": "Save my preferences",
+    "options": {
+      "airlines": "Airlines",
+      "airports": "Airports",
+      "bizjets": "Business Jets News",
+      "institutions": "Institutions",
+      "formations": "Training",
+      "accords": "Air Agreements",
+      "allRegions": "All regions",
+      "quotes": "They Said",
+      "onThisDay": "On This Day"
+    },
+    "regions": {
+      "central": "Central Africa",
+      "west": "West Africa",
+      "east": "East Africa",
+      "south": "Southern Africa",
+      "north": "North Africa",
+      "all": "All Africa"
+    }
+  },
+  "home": {
+    "title": "News",
+    "search": "Search articles...",
+    "categories": "Categories",
+    "latestNews": "Latest News",
+    "flashNews": "Breaking News",
+    "recentNews": "Recent News",
+    "popularNews": "Popular News",
+    "latestPublications": "Latest Publications",
+    "magazines": "E-Magazines",
+    "seeAll": "See all",
+    "readMore": "Read more",
+    "filters": {
+      "title": "Filters",
+      "category": "Category",
+      "region": "Region",
+      "country": "Country",
+      "period": "Period",
+      "apply": "Apply",
+      "reset": "Reset"
+    }
+  },
+  "article": {
+    "publishedOn": "Published on",
+    "by": "by",
+    "tags": "Tags",
+    "relatedArticles": "Related Articles",
+    "saveArticle": "Save article",
+    "saved": "Saved",
+    "share": "Share",
+    "readTime": "{{minutes}} min read"
+  },
+  "mySpace": {
+    "title": "My Space",
+    "savedArticles": "Saved Articles",
+    "history": "History",
+    "library": "Library",
+    "calendar": "Calendar",
+    "languages": "Languages",
+    "notifications": "Notifications",
+    "preferences": "Preferences",
+    "support": "Support",
+    "editorial": "Editorial Team",
+    "newsletter": "Newsletter",
+    "jobs": "Jobs",
+    "shareApp": "Share App",
+    "rateApp": "Rate App",
+    "followUs": "Follow Us",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "contact": "Contact",
+    "about": "About News Aero",
+    "logout": "Logout",
+    "profile": "Profile",
+    "subscription": "Subscription"
+  },
+  "tabs": {
+    "home": "News",
+    "liveNews": "Live",
+    "eMagazine": "E-magazine",
+    "search": "Search",
+    "mySpace": "My Space"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "notifications": "Notifications",
+    "notificationsEnabled": "Enabled",
+    "notificationsDisabled": "Disabled",
+    "darkMode": "Dark Mode",
+    "textSize": "Text Size",
+    "clearCache": "Clear Cache",
+    "version": "Version"
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search articles, authors...",
+    "results": "Results",
+    "noResults": "No results found",
+    "recent": "Recent searches",
+    "suggestions": "Suggestions"
+  },
+  "liveNews": {
+    "title": "Live",
+    "breaking": "BREAKING NEWS",
+    "live": "Live",
+    "update": "Update",
+    "refresh": "Refresh"
+  },
+  "magazine": {
+    "title": "E-Magazines",
+    "latestIssue": "Latest Issue",
+    "allIssues": "All Issues",
+    "pages": "{{count}} pages",
+    "download": "Download",
+    "read": "Read",
+    "issueDate": "Issue {{date}}"
+  }
+}
+
